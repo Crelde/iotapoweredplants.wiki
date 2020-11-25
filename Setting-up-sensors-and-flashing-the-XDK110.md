@@ -1,0 +1,1 @@
+# Setting up sensors and flashing the XDK110
