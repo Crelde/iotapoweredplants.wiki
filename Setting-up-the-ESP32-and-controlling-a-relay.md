@@ -1,4 +1,3 @@
-# Introduction
 This part of the project enables you to switch on/off a water pump, by connecting it to a esp32 board with a relay! Here you can see what you need, how you set it up and finally how to flash the ESP32 to run the code.
 ## Parts
 * 1x [ESP32 Development board](https://minielektro.dk/esp32-udviklingskort-med-wifi-bluetooth.html)
