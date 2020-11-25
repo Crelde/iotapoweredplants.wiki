@@ -1,4 +1,3 @@
-# Introduction
 Welcome to the Iota Powered Plants Wiki! :) 
 
 In the following pages you can find out how to get everything up and running yourself.
