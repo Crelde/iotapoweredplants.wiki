@@ -32,7 +32,7 @@ The first thing to do is go to the **source** folder and open the **IotaPlants.h
 
 Now you should be able to flash the xdk, by building the project and clicking the flash button.
 
-But if you want to add more sensor datapoints, for example from analog sensors, you need to edit the IotaPlants.c file.
+But we want to extend it.
 
 To be able to gather data from analog sensors we need to use the Analog to Digital Converter (ADC).
 
@@ -41,21 +41,21 @@ The XDK110 has two ADC pins (PD5 and PD6) so you have to use one of those. Check
 In my case I have added an analog moisture sensor, so what we want to do here is measure the resistance. Because it has a proportional value to the moisture in the soil! You can read more about how the sensor works [here](https://lastminuteengineers.com/soil-moisture-sensor-arduino-tutorial)
 ![](https://lastminuteengineers.com/wp-content/uploads/arduino/Soil-Moisture-Sensor-Working.gif)
 
-Now we need two files in the sensors folder, here I have added **External.c**.
+We need to add two files in the sensors folder. First **External.c**.
 
 It has an init function where I configure the ADC pin (PD5) as an input with a pull-down resistor.
 
-Then we have the **processExternalData** that does the bulk of the work and reports the value back when called. You can read more about how the ADC works on the XDK 110 [here](https://developer.bosch.com/web/xdk/analog-to-digital-converter).
+It also has the function **processExternalData** that does the bulk of the work and reports the value back when called. You can read more about how the ADC works on the XDK 110 [here](https://developer.bosch.com/web/xdk/analog-to-digital-converter).
 
-We also add an **External.h** file to the protected folder, to be able to import it.
+The second file we have to add is a header file **External.h** to the protected folder, to be able to import it.
 
 Now that we have our new sensor functionality created, we need to use it in the **IotaPlants.C** file!
 
-First I add the include to our header file:
+First add the include to our header file:
 ```C
 #include "External.h"
 ```
-Then I add an entry to the typesSensors array in the beginning of the file: 
+Then add an entry to the typesSensors array in the beginning of the file: 
 ```C
 bool typesSensors[8] = {
 						true, //ENVIRONMENTAL
@@ -138,7 +138,7 @@ Last thing in the **IotaPlants.C** file is that we have to add code to actually 
 		    }
 ```
 
-The final thing to be able to build the project is that we must expand the Makefile to include the **BSP_BoardShared.h** interface. We must also add the **External.c** as seen below.
+The final thing to be able to build the project is that we must expand the **Makefile** to include the **BSP_BoardShared.h** interface. We must also add the **External.c** as seen below.
 ```makefile
 #List all the application header file under variable BCDS_XDK_INCLUDES in a similar pattern as below
 export BCDS_XDK_INCLUDES = \
@@ -158,6 +158,6 @@ export BCDS_XDK_APP_SOURCE_FILES = \
 	$(BCDS_APP_SOURCE_DIR_SENSORS)/External.c \
 
 ```
-Now you should be ready to build and flash the XDK and you should start seeing data come into Keepy, if you have set that part up!
+Now you should be ready to build and flash the XDK and you should start seeing data come into Keepy, if you have set that part up, if you haven't click below to do it!
 ## Next steps
 [Learn to set up an ESP32 to listen to these values we have just setup and control a relay](https://github.com/Crelde/iotapoweredplants/wiki/Setting-up-the-ESP32-and-controlling-a-relay)!
