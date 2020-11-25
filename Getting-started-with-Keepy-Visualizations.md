@@ -141,7 +141,5 @@ Returns the last 5 messages that match the specified channelId, sorted by descen
 
 Returns the last message saved to the database.
 
-## Tweak it!
-
-### Next steps
+## Next steps
 That was the end of the walk through, by now you should have all three things running and you should see your own sensor data in your /viz.
