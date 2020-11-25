@@ -151,3 +151,5 @@ Read the serial port:
 ```
 copy COM1: con:
 ```
+## Next steps
+[Learn how to set up Keepy with live visualization of the data!](https://github.com/Crelde/iotapoweredplants/wiki/Getting-started-with-Keepy-Visualizations)
