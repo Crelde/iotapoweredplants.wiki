@@ -13,3 +13,7 @@ There might be some differences to my basil plant and indoor farming plants. Man
 Here I have sketched the project setup, to get an initial understanding of the base components that make up the project!
 
 ![](https://i.imgur.com/FTKDHhv.png)
+
+
+### Whats next
+[Learn how to set up the XDK 110 with analog sensors added](https://github.com/Crelde/iotapoweredplants/wiki/Setting-up-analog-sensors-and-flashing-the-XDK110)
