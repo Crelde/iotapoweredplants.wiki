@@ -13,7 +13,7 @@ The Bosch XDK is a nifty device that packs a bunch of sensors into a small packa
 I wasn't able to find any Fritzing components for the XDK Extension Bus. So I added an Arduino to show how to wire the sensor. Instead of connecting to the A0 on the Arduino, you should connect it to an ADC pin on the Extension Bus for example the PD5 pin.
 
 </br>
-<img src="https://i.imgur.com/5STSVZW.png" width="300">
+<img src="https://i.imgur.com/5STSVZW.png" width="400">
 <img src="https://s3.eu-central-1.amazonaws.com/knowlegebase-images/000_misc/000_technical_information/fig2.png" width="300">
 </br>
 
