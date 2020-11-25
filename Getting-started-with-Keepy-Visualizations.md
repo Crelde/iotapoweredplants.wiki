@@ -1,4 +1,4 @@
-Here you can see how to set up this Keepy version where you can follow the data live through a web page! :)
+Here you can see how to set up this version of Keepy where you can follow the data live through a web page! :)
 
 Here is a gif of the visualization page in action:
 ![](https://i.imgur.com/oDCF556.gif)
