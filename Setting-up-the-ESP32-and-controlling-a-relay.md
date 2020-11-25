@@ -11,6 +11,8 @@ This part of the project enables you to switch on/off a water pump, by connectin
 ### ESP32 Schematic
 <img src="https://i.imgur.com/xIdlcih.png" width="350"></img>
 
+For this setup it would have been more correct to use a transistor instead of a relay, but in a larger scale setup where the pump is powered from an external data source a relay would make more sense.
+
 ### My setup
 Here you can see my actual wiring, sorry for the terrible colors on the wires.
 
@@ -18,7 +20,6 @@ Here you can see my actual wiring, sorry for the terrible colors on the wires.
 
 In the schematic you can see the ESP32 board, the grey wire is connected to GPIO27 which is setup to be Relay 1 in the ESP32 code.
 
-For this setup it might have been more correct to use a transistor instead of a relay, but in a larger scale setup where the pump is powered from an external data source a relay would make more sense.
 
 The Out part of the relay gets power from the ESP32 through the power channel on the breadboard and is then connected to the power wire of the pump. The ground wire on the pump is connected to the GND channel.
 
